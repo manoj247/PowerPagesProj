@@ -1,0 +1,12 @@
+- adx_anonymoususersrole: true
+  adx_authenticatedusersrole: false
+  adx_name: Anonymous Users
+  adx_webroleid: 1f204e01-3109-472a-a5f1-2d4d2ca1a01c
+- adx_anonymoususersrole: false
+  adx_authenticatedusersrole: false
+  adx_name: Administrators
+  adx_webroleid: 3ec20ee4-3fce-4833-bc5e-d1ae0b291e9b
+- adx_anonymoususersrole: false
+  adx_authenticatedusersrole: true
+  adx_name: Authenticated Users
+  adx_webroleid: b7db8c34-f7e5-4e80-a7aa-2977ed521eb7

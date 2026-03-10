@@ -1,0 +1,14 @@
+- adx_managecontentsnippets: false
+  adx_managesitemarkers: false
+  adx_manageweblinksets: false
+  adx_name: Preview permission for Blank Template
+  adx_previewunpublishedentities: true
+  adx_websiteaccessid: b5b1db4d-9adb-45b6-9ab0-916d5e2ea442
+- adx_managecontentsnippets: true
+  adx_managesitemarkers: true
+  adx_manageweblinksets: true
+  adx_name: Administrative permissions for Blank Template
+  adx_previewunpublishedentities: true
+  adx_websiteaccess_webrole:
+  - 3ec20ee4-3fce-4833-bc5e-d1ae0b291e9b
+  adx_websiteaccessid: e3562189-3dc6-4144-8a66-cf507681a352
